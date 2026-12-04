@@ -17,21 +17,6 @@ var pattern = map[rune]int{
 	'v': 5,
 }
 
-type branchResult struct {
-	highestDist int
-	route string
-}
-
-type record struct {
-	dist int
-	thisC rune
-	prevBest rune
-}
-
-type routeNode struct {
-	colorRecords []record
-}
-
 func calcDistTraveled(input []rune) int {
 	// start at r which is 0
 	currIdx := 'r'
