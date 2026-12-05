@@ -21,15 +21,6 @@ type action struct {
 	left, right string
 }
 
-func genActionKey(actions []action) string {
-	b := strings.Builder{}
-	for _, act := range actions {
-		b.WriteString(act.actionType)
-		b.WriteString(",")
-	}
-	return b.String()
-}
-
 func initPossibleActions(tokens []string, possibleActions []action) []action {
 	for _, token := range tokens {
 		if token == backspace {
@@ -185,6 +176,5 @@ func main() {
 			}
 		}
 	}
-
 	fmt.Println(sum)
 }
